@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option go_package = "github.com/vsespontanno/gochat-grpc/internal/proto";
+
+service PhagalService {
+  rpc ProcessRequest(Request) returns (Response);
+}
+
+message Request {
+  string query = 1;
+}
+
+message Response {
+  string result = 1;
+}
